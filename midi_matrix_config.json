@@ -1,0 +1,14 @@
+{
+    "servers": [
+        {
+            "name": "Pianistpro",
+            "port": "5004"
+        }
+    ],
+    "connections": [
+        {
+            "src": "USB Device 0x7104:0x2202:USB Device 0x7104:0x2202 MIDI 2 16:1",
+            "dst": "Pianistpro:iPad 128:2"
+        }
+    ]
+}
